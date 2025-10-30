@@ -27,3 +27,5 @@ Animation that looks like the bottom navigation of the Mac operating system.
 4. Style the parent element and its children as you want.
 
 And you have done it. hope the animation satisfies your needs ❤️🔥.
+
+hello
